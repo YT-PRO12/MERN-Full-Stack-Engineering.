@@ -4,14 +4,14 @@
 
 ## Validation matrix
 
-| Area | Representative checks | Evidence to retain |
-|---|---|---|
-| Input contracts | Missing, malformed, wrong-type, boundary, and oversized values | Focused unit tests and clear error assertions |
-| Core behavior | Normal path, alternate path, and invariant-preserving state transitions | Deterministic tests with explicit expected outcomes |
-| Regression safety | Re-run neighboring feature tests after shared utility changes | CI run URL and test summary |
-| Security and privacy | Authorization boundaries, secret handling, and safe error responses | Negative authorization tests; secret scan where configured |
-| Reproducibility | Clean install/build and documented local verification commands | Runtime versions, command output, dependency lockfiles |
-| Documentation | Setup, configuration, known limitations, and examples agree with code | Link check and reviewed documentation diff |
+| Area                 | Representative checks                                                   | Evidence to retain                                         |
+| -------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Input contracts      | Missing, malformed, wrong-type, boundary, and oversized values          | Focused unit tests and clear error assertions              |
+| Core behavior        | Normal path, alternate path, and invariant-preserving state transitions | Deterministic tests with explicit expected outcomes        |
+| Regression safety    | Re-run neighboring feature tests after shared utility changes           | CI run URL and test summary                                |
+| Security and privacy | Authorization boundaries, secret handling, and safe error responses     | Negative authorization tests; secret scan where configured |
+| Reproducibility      | Clean install/build and documented local verification commands          | Runtime versions, command output, dependency lockfiles     |
+| Documentation        | Setup, configuration, known limitations, and examples agree with code   | Link check and reviewed documentation diff                 |
 
 ## Definition of done
 

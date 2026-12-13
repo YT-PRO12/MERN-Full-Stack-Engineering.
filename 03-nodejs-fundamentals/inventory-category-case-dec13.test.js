@@ -8,10 +8,13 @@ test('category keys remain case-sensitive and insertion ordered', () => {
     { category: 'books', price: 20 },
     { category: 'Books', price: 5 },
   ]);
-  assert.deepEqual([...result.entries()], [
-    ['Books', { count: 2, value: 15 }],
-    ['books', { count: 1, value: 20 }],
-  ]);
+  assert.deepEqual(
+    [...result.entries()],
+    [
+      ['Books', { count: 2, value: 15 }],
+      ['books', { count: 1, value: 20 }],
+    ],
+  );
 });
 
 test('special object property names remain ordinary Map categories', () => {
